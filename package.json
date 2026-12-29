@@ -1,9 +1,9 @@
 {
   "dependencies": {
     "@react-native-segmented-control/segmented-control": "~2.5.7",
-    "@sudobility/components-rn": "^1.0.163"
+    "@sudobility/components-rn": "^1.0.166"
   },
-  "version": "0.0.19",
+  "version": "0.0.20",
   "repository": {
     "type": "git",
     "url": "https://github.com/Sudobility/mixr_app_rn.git"
